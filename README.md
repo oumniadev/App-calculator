@@ -1,2 +1,2 @@
 # App-calculator
-Une application de calculatrice développée en Python avec Tkinter. Elle permet d’effectuer les opérations mathématiques de base (addition, soustraction, multiplication et division) à travers une interface graphique simple et facile à utiliser.
+A simple calculator application developed using Python and Tkinter. It provides a user-friendly graphical interface for performing basic arithmetic operations such as addition, subtraction, multiplication, and division.
